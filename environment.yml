@@ -1,0 +1,22 @@
+name: feddbp
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy<2.0
+  - scipy
+  - matplotlib
+  - h5py
+  - scikit-learn
+  - tqdm
+
+  # 你的代码里用到了这个优化库
+  # - cvxpy
+
+  - pip:
+    - torch==2.0.1
+    - torchvision==0.15.2
